@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FoliOpus — Portofolio Digital Premium untuk Personal Branding</title>
+<meta name="description" content="FoliOpus membantu mahasiswa, fresh graduate, freelancer, dan profesional muda membangun portofolio digital interaktif yang elegan, modern, dan siap dipublikasikan—tanpa coding.">
+<meta name="theme-color" content="#050505">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="FoliOpus — Portofolio Digital Premium untuk Personal Branding">
+<meta property="og:description" content="Bangun portofolio digital yang membuat profilmu terlihat lebih profesional, modern, dan siap dilirik. Tanpa coding, hosting Vercel siap pakai.">
+<meta property="og:url" content="https://foliopus.vercel.app/">
+<meta property="og:site_name" content="FoliOpus">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FoliOpus — Portofolio Digital Premium">
+<meta name="twitter:description" content="Portofolio digital interaktif untuk personal branding profesional muda. Tanpa coding.">
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23D6A84F'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia' font-weight='700' font-size='18' fill='%231a1407'%3EF%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient-bg"></div>
+<div class="ambient-grid"></div>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="nav" id="nav" aria-label="Navigasi utama">
+  <a href="#hero" class="nav-logo">
+    <span class="nav-logo-mark">F</span>
+    <span>FoliOpus</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#hero">Beranda</a></li>
+    <li><a href="#features">Fitur</a></li>
+    <li><a href="#templates">Template</a></li>
+    <li><a href="#pricing">Harga</a></li>
+    <li><a href="#process">Proses</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <div class="nav-cta">
+    <a href="login.html" class="btn btn-ghost btn-sm">Masuk</a>
+    <a href="#templates" class="btn btn-primary btn-sm">Lihat Template <span class="arrow">→</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false"><span></span></button>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <span class="eyebrow">Portfolio Digital Interaktif untuk Personal Branding</span>
+        <h1 class="display-1">
+          Bangun portofolio digital yang membuat profilmu terlihat
+          <span class="italic-accent">lebih profesional</span>,
+          modern, dan <span class="gold-text">siap dilirik</span>.
+        </h1>
+        <p class="lead">
+          FoliOpus membantumu menyusun website portofolio yang elegan, interaktif, dan siap dipublikasikan—tanpa perlu menulis satu baris kode. Cocok untuk mahasiswa, fresh graduate, freelancer, dan profesional muda yang serius membangun personal branding.
+        </p>
+        <div class="hero-actions">
+          <a href="#templates" class="btn btn-primary btn-lg">Eksplor Template <span class="arrow">→</span></a>
+          <a href="#pricing" class="btn btn-ghost btn-lg">Lihat Paket Premium</a>
+        </div>
+        <div class="hero-meta">
+          <div class="hero-meta-item">
+            <span class="num">3</span>
+            <span class="lbl">Tier Template</span>
+          </div>
+          <div class="hero-meta-item">
+            <span class="num">100%</span>
+            <span class="lbl">Responsive</span>
+          </div>
+          <div class="hero-meta-item">
+            <span class="num">&lt;2s</span>
+            <span class="lbl">Load Time</span>
+          </div>
+          <div class="hero-meta-item">
+            <span class="num">∞</span>
+            <span class="lbl">Live Preview</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="mockup-window">
+          <div class="mockup-bar">
+            <i></i><i></i><i></i>
+            <span class="url">foliopus.vercel.app/portfolio</span>
+          </div>
+          <div class="mockup-body">
+            <span class="mockup-hero-tag">● Available for Work</span>
+            <h3 class="mockup-hero-title">Designing experiences that <em style="color:var(--gold-light)">feel</em> premium.</h3>
+            <p class="mockup-hero-sub">Product designer & frontend engineer. Building digital products at the intersection of craft and clarity.</p>
+            <div class="mockup-hero-btns">
+              <span class="mockup-btn p">View Work →</span>
+              <span class="mockup-btn g">Get in Touch</span>
+            </div>
+            <div class="mockup-grid-2">
+              <div class="mockup-card">
+                <div class="label">Projects</div>
+                <div class="val">24</div>
+                <div class="bar"></div>
+              </div>
+              <div class="mockup-card mockup-card-2">
+                <div class="label">Impact Score</div>
+                <div class="val">9.4</div>
+                <div class="bar"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="hero-badge b1"><span class="dot"></span> Mobile Friendly</span>
+        <span class="hero-badge b2"><span class="dot"></span> SEO Ready</span>
+        <span class="hero-badge b3"><span class="dot"></span> Live Preview</span>
+        <span class="hero-badge b4"><span class="dot"></span> Vercel Hosting</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ TRUST STRIP ============ -->
+<section class="trust" aria-label="Nilai utama">
+  <div class="container">
+    <div class="trust-row">
+      <span class="trust-item"><span class="ico">✓</span> Native HTML / CSS / JS</span>
+      <span class="trust-item"><span class="ico">✓</span> Responsive Design</span>
+      <span class="trust-item"><span class="ico">✓</span> Fast Loading</span>
+      <span class="trust-item"><span class="ico">✓</span> Personal Branding Ready</span>
+      <span class="trust-item"><span class="ico">✓</span> Self-Managed atau Full-Service</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROBLEM ============ -->
+<section id="problem">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-divider"></span>
+      <span class="eyebrow">Masalah yang kami selesaikan</span>
+      <h2 class="display-2" style="margin-top:18px">CV statis sudah tidak cukup untuk <span class="italic-accent">era sekarang</span>.</h2>
+      <p class="lead">Recruiter, klien, dan kolaborator melihat profil digitalmu dalam hitungan detik. Kalau yang muncul cuma PDF dan link acak, kamu kehilangan kesempatan sebelum sempat memperkenalkan karyamu.</p>
+    </div>
+
+    <div class="problem-grid">
+      <div class="problem-card reveal">
+        <div class="x">!</div>
+        <h4>CV biasa terlihat statis</h4>
+        <p>Dokumen satu halaman tidak mampu menampilkan proses, hasil, dan kepribadian di balik karyamu.</p>
+      </div>
+      <div class="problem-card reveal">
+        <div class="x">!</div>
+        <h4>Link portofolio berantakan</h4>
+        <p>Drive, Behance, GitHub, Medium—tersebar di mana-mana. Personal branding jadi tidak fokus dan sulit diingat.</p>
+      </div>
+      <div class="problem-card reveal">
+        <div class="x">!</div>
+        <h4>Tidak punya waktu untuk coding</h4>
+        <p>Belajar HTML, CSS, hosting, dan domain butuh berminggu-minggu. Sementara kesempatan tidak menunggu.</p>
+      </div>
+    </div>
+
+    <div class="problem-solution reveal">
+      <span class="eyebrow" style="margin-bottom:16px">FoliOpus hadir sebagai jawaban</span>
+      <h3>Satu link. Satu identitas. Satu kesan profesional.</h3>
+      <p>Template portofolio yang dirancang untuk konversi—dari first impression sampai recruiter klik tombol kontak. Tinggal isi data, langsung publish.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section id="features">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-divider"></span>
+      <span class="eyebrow">Fitur unggulan</span>
+      <h2 class="display-2" style="margin-top:18px">Semua yang kamu butuhkan untuk tampil <span class="gold-text">kredibel</span>.</h2>
+      <p class="lead">Setiap detail dirancang agar portofoliomu cepat dibuat, mudah dikustom, dan terlihat profesional sejak detik pertama dikunjungi.</p>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature reveal">
+        <div class="feature-ico">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/></svg>
+        </div>
+        <h4>Live Preview</h4>
+        <p>Lihat hasil portofolio secara langsung setiap perubahan data, tanpa rebuild manual.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-ico">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+        </div>
+        <h4>Template Siap Pakai</h4>
+        <p>Tiga tier desain yang sudah dipoles—tinggal pilih sesuai kepribadian dan tujuan kariermu.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-ico">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </div>
+        <h4>SEO Basic</h4>
+        <p>Meta tags, Open Graph, dan struktur semantik sudah terkonfigurasi sejak awal.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-ico">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+        </div>
+        <h4>Mobile Responsive</h4>
+        <p>Tampilan dioptimalkan dari layar 360px sampai monitor lebar—rapi di semua perangkat.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-ico">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4M6 8l-4 4 4 4M14.5 4l-5 16"/></svg>
+        </div>
+        <h4>GitHub &amp; Vercel Publish</h4>
+        <p>Workflow deployment yang sederhana lewat repository GitHub dan hosting Vercel gratis.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-ico">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+        </div>
+        <h4>Easy Custom Data</h4>
+        <p>Semua konten diedit dari satu file <code style="color:var(--gold-light);font-size:12px">data.js</code>—tanpa menyentuh struktur HTML.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-ico">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <h4>Full-Service Assistance</h4>
+        <p>Tim kami siap membantu isi data, kustom warna, dan publikasi—jika kamu ingin terima beres.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-ico">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 7v6c0 5 3.5 8.5 8 9 4.5-.5 8-4 8-9V7z"/></svg>
+        </div>
+        <h4>Premium Visual Identity</h4>
+        <p>Tipografi editorial, palet emas, dan motion halus yang membuat profilmu terasa eksklusif.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEMPLATES CATALOG ============ -->
+<section id="templates">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-divider"></span>
+      <span class="eyebrow">Katalog Template</span>
+      <h2 class="display-2" style="margin-top:18px">Tiga tier. Satu standar: <span class="italic-accent">premium</span>.</h2>
+      <p class="lead">Mulai dari yang sederhana sampai paket eksklusif. Setiap template punya identitas visual berbeda agar cocok dengan tahap kariermu.</p>
+    </div>
+
+    <div class="tpl-grid">
+      <!-- Starter -->
+      <article class="tpl-card reveal">
+        <span class="tpl-badge">Starter</span>
+        <div class="tpl-preview">
+          <div class="mp mp-starter">
+            <div class="mp-bar"><i></i><i></i><i></i></div>
+            <div class="mp-text-center">
+              <div class="mp-circle"></div>
+              <div class="mp-line w1" style="margin:0 auto"></div>
+              <div class="mp-line w2" style="margin:6px auto"></div>
+              <div class="mp-chips">
+                <span class="mp-chip">Design</span>
+                <span class="mp-chip">Frontend</span>
+                <span class="mp-chip">UI/UX</span>
+              </div>
+              <div style="margin-top:16px; display:flex; flex-direction:column; gap:4px">
+                <div class="mp-line" style="width:80%; margin:0 auto"></div>
+                <div class="mp-line" style="width:60%; margin:0 auto"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tpl-body">
+          <div class="tpl-meta">
+            <h3 class="tpl-name">FoliOpus Starter</h3>
+            <span class="tpl-price">Rp149.000</span>
+          </div>
+          <p class="tpl-desc">Portofolio single-page sederhana, cepat, dan cocok untuk mahasiswa pemula yang baru membangun personal branding.</p>
+          <ul class="tpl-features">
+            <li>1 halaman terstruktur</li>
+            <li>Bio, skills, projects, contact</li>
+            <li>Mobile responsive penuh</li>
+            <li>Basic SEO + meta tags</li>
+            <li>Editable lewat <code style="color:var(--gold-light)">data.js</code></li>
+          </ul>
+          <div class="tpl-cta">
+            <a href="./template-1/index.html" class="btn btn-ghost btn-sm">Preview Starter <span class="arrow">→</span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Pro -->
+      <article class="tpl-card reveal">
+        <span class="tpl-badge" style="background:var(--gold-soft);color:var(--gold-light);border-color:var(--gold-glow)">Pro · Popular</span>
+        <div class="tpl-preview">
+          <div class="mp mp-pro">
+            <div class="mp-big">
+              <div class="h"></div>
+              <div class="s"></div>
+              <div class="s" style="width:25%"></div>
+            </div>
+            <div class="mp-row" style="margin-top:8px">
+              <div class="mp-block"><div class="l1"></div><div class="l2"></div></div>
+              <div class="mp-block"><div class="l1"></div><div class="l2" style="width:60%"></div></div>
+              <div class="mp-block"><div class="l1"></div><div class="l2" style="width:80%"></div></div>
+            </div>
+            <div class="mp-tl"><i></i><div class="ln"></div><i></i><div class="ln"></div><i></i><div class="ln"></div><i></i></div>
+            <div class="mp-row" style="margin-top:8px">
+              <div class="mp-block" style="grid-column:span 2"><div class="l1"></div><div class="l2" style="width:70%"></div></div>
+              <div class="mp-block"><div class="l1"></div><div class="l2"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="tpl-body">
+          <div class="tpl-meta">
+            <h3 class="tpl-name">FoliOpus Pro</h3>
+            <span class="tpl-price">Rp299.000</span>
+          </div>
+          <p class="tpl-desc">Portofolio multi-section untuk profesional muda, freelancer, dan personal branding yang lebih serius.</p>
+          <ul class="tpl-features">
+            <li>Multi-section dengan timeline</li>
+            <li>Project showcase &amp; stats</li>
+            <li>Contact modal interaktif</li>
+            <li>Smooth scroll &amp; active nav</li>
+            <li>Visual identity lebih kaya</li>
+          </ul>
+          <div class="tpl-cta">
+            <a href="./template-2/index.html" class="btn btn-ghost btn-sm">Preview Pro <span class="arrow">→</span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Premium -->
+      <article class="tpl-card is-premium reveal">
+        <span class="tpl-badge">★ Most Premium</span>
+        <div class="tpl-preview">
+          <div class="mp mp-premium">
+            <div class="mp-glow"></div>
+            <span class="mp-eyebrow">Signature Edition</span>
+            <div class="mp-name">Alexander Ren</div>
+            <div class="mp-role">Senior Product Designer</div>
+            <div class="mp-cards">
+              <div class="mp-mini"><div class="n">48</div><div class="lb">Projects</div></div>
+              <div class="mp-mini"><div class="n">12+</div><div class="lb">Years</div></div>
+              <div class="mp-mini"><div class="n">2.4M</div><div class="lb">Users</div></div>
+              <div class="mp-mini"><div class="n">9.6</div><div class="lb">Rating</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="tpl-body">
+          <div class="tpl-meta">
+            <h3 class="tpl-name">FoliOpus Premium</h3>
+            <span class="tpl-price">Rp499.000</span>
+          </div>
+          <p class="tpl-desc">Paket visual eksklusif untuk kreator, software engineer, dan profesional yang ingin terlihat standout di industri.</p>
+          <ul class="tpl-features">
+            <li>Cinematic hero + animated role</li>
+            <li>Case study editorial layout</li>
+            <li>Achievement metrics + counters</li>
+            <li>Interactive experience timeline</li>
+            <li>Premium motion &amp; refined branding</li>
+          </ul>
+          <div class="tpl-cta">
+            <a href="./template-3/index.html" class="btn btn-primary btn-sm">Preview Premium <span class="arrow">→</span></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICING / COMPARISON ============ -->
+<section id="pricing">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-divider"></span>
+      <span class="eyebrow">Paket &amp; Harga</span>
+      <h2 class="display-2" style="margin-top:18px">Investasi sekali, <span class="gold-text">pakai bertahun-tahun</span>.</h2>
+      <p class="lead">Pilih paket yang paling sesuai dengan tahap kariermu. Semua paket include source code lengkap dan panduan deploy.</p>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="price-card reveal">
+        <span class="price-tier">Starter</span>
+        <h3 class="price-name">Foundation</h3>
+        <p class="price-best">Untuk mahasiswa &amp; pemula yang baru menyusun personal branding.</p>
+        <div class="price-num">Rp149<small>.000 / lisensi</small></div>
+        <div class="price-divider"></div>
+        <ul class="price-list">
+          <li>1 halaman lengkap</li>
+          <li>Hero, bio, skills, projects, contact</li>
+          <li>Kustomisasi via data.js</li>
+          <li>Preview lokal &amp; Vercel</li>
+          <li>Panduan deploy PDF</li>
+          <li class="no">Case study layout</li>
+          <li class="no">Full-service setup</li>
+        </ul>
+        <a href="./template-1/index.html" class="btn btn-ghost">Lihat Starter</a>
+      </div>
+
+      <div class="price-card reveal">
+        <span class="price-tier">Pro</span>
+        <h3 class="price-name">Professional</h3>
+        <p class="price-best">Untuk freelancer &amp; profesional muda yang siap tampil serius.</p>
+        <div class="price-num">Rp299<small>.000 / lisensi</small></div>
+        <div class="price-divider"></div>
+        <ul class="price-list">
+          <li>Multi-section lengkap</li>
+          <li>Timeline &amp; project showcase</li>
+          <li>Stats &amp; achievement section</li>
+          <li>Contact modal interaktif</li>
+          <li>Active nav &amp; smooth reveal</li>
+          <li>Email support 14 hari</li>
+          <li class="no">Premium motion suite</li>
+        </ul>
+        <a href="./template-2/index.html" class="btn btn-ghost">Lihat Pro</a>
+      </div>
+
+      <div class="price-card featured reveal">
+        <span class="price-tier">Premium</span>
+        <h3 class="price-name">Signature</h3>
+        <p class="price-best">Untuk creator &amp; engineer yang ingin terlihat eksklusif di portofolionya.</p>
+        <div class="price-num">Rp499<small>.000 / lisensi</small></div>
+        <div class="price-divider"></div>
+        <ul class="price-list">
+          <li>Cinematic editorial layout</li>
+          <li>Case study highlight section</li>
+          <li>Animated metrics &amp; counters</li>
+          <li>Interactive timeline</li>
+          <li>Project detail modal</li>
+          <li>Refined branding kit</li>
+          <li>Priority support 30 hari</li>
+        </ul>
+        <a href="./template-3/index.html" class="btn btn-primary">Lihat Premium</a>
+      </div>
+
+      <div class="price-card reveal">
+        <span class="price-tier">Add-on</span>
+        <h3 class="price-name">Full-Service</h3>
+        <p class="price-best">Terima beres: kami isi data, custom warna, dan deploy untukmu.</p>
+        <div class="price-num">+Rp199<small>.000 / proyek</small></div>
+        <div class="price-divider"></div>
+        <ul class="price-list">
+          <li>Setup data &amp; konten</li>
+          <li>Kustom warna &amp; logo</li>
+          <li>Deploy ke Vercel</li>
+          <li>Setup custom domain</li>
+          <li>1x revisi major</li>
+          <li>Handover &amp; tutorial</li>
+          <li class="no">Maintenance bulanan</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline" data-toast="Permintaan full-service tercatat. Tim kami akan menghubungimu (demo).">Pesan Layanan</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section id="process">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-divider"></span>
+      <span class="eyebrow">Cara Kerja</span>
+      <h2 class="display-2" style="margin-top:18px">Empat langkah dari nol sampai <span class="italic-accent">live</span>.</h2>
+      <p class="lead">Proses yang transparan dan terstruktur. Tanpa drama teknis, tanpa kejutan tagihan.</p>
+    </div>
+
+    <div class="process">
+      <div class="step reveal">
+        <div class="step-num">01</div>
+        <h4>Pilih Template</h4>
+        <p>Tentukan tier yang paling sesuai dengan gaya dan tahap kariermu.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">02</div>
+        <h4>Isi Data Portofolio</h4>
+        <p>Edit <code style="color:var(--gold-light)">data.js</code> atau kirim materi ke tim kami.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">03</div>
+        <h4>Preview &amp; Revisi</h4>
+        <p>Lihat hasilnya secara live, sesuaikan sampai benar-benar pas.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">04</div>
+        <h4>Publikasi</h4>
+        <p>Deploy ke Vercel, dapatkan satu link untuk personal brandingmu.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SHOWCASE ============ -->
+<section id="showcase">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-divider"></span>
+      <span class="eyebrow">Showcase</span>
+      <h2 class="display-2" style="margin-top:18px">Cocok untuk <span class="gold-text">berbagai profil</span>.</h2>
+      <p class="lead">Setiap template fleksibel disesuaikan dengan bidangmu—dari engineer sampai creative designer.</p>
+    </div>
+
+    <div class="showcase-grid">
+      <div class="showcase-card reveal">
+        <div class="showcase-preview sc-dev">
+          <div class="code">
+<span class="c">// portfolio.js</span><br>
+<span class="k">const</span> me = {<br>
+&nbsp;&nbsp;role: <span class="s">"Software Engineer"</span>,<br>
+&nbsp;&nbsp;stack: [<span class="s">"React"</span>, <span class="s">"Node"</span>],<br>
+&nbsp;&nbsp;shipped: <span class="k">true</span><br>
+};
+          </div>
+        </div>
+        <div class="showcase-body">
+          <span class="showcase-tag">Developer</span>
+          <h4>Software Engineer Portfolio</h4>
+          <p>Highlight stack, proyek open source, dan kontribusi teknis dengan tampilan yang terstruktur.</p>
+        </div>
+      </div>
+
+      <div class="showcase-card reveal">
+        <div class="showcase-preview sc-creative">
+          <div class="blob b1"></div>
+          <div class="blob b2"></div>
+          <div class="shape"></div>
+        </div>
+        <div class="showcase-body">
+          <span class="showcase-tag">Creative</span>
+          <h4>Creative Designer Portfolio</h4>
+          <p>Tampilkan visual karya dengan layout editorial yang membuat setiap proyek bernapas.</p>
+        </div>
+      </div>
+
+      <div class="showcase-card reveal">
+        <div class="showcase-preview sc-growth">
+          <div class="stat"><span class="v">2.4M</span><span class="l">Users Reached</span></div>
+          <div class="stat"><span class="v">+38%</span><span class="l">Conversion Lift</span></div>
+          <div class="chart">
+            <svg viewBox="0 0 200 50" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="gv" x1="0" x2="0" y1="0" y2="1">
+                  <stop offset="0" stop-color="#D6A84F" stop-opacity="0.4"/>
+                  <stop offset="1" stop-color="#D6A84F" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <path d="M0,40 L25,32 L50,35 L75,22 L100,28 L125,15 L150,18 L175,8 L200,12 L200,50 L0,50 Z" fill="url(#gv)"/>
+              <path d="M0,40 L25,32 L50,35 L75,22 L100,28 L125,15 L150,18 L175,8 L200,12" stroke="#D6A84F" stroke-width="1.5" fill="none"/>
+            </svg>
+          </div>
+        </div>
+        <div class="showcase-body">
+          <span class="showcase-tag">Product / Growth</span>
+          <h4>Product &amp; Growth Portfolio</h4>
+          <p>Tonjolkan metrik, dampak bisnis, dan studi kasus produk dalam format yang persuasif.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SOCIAL PROOF ============ -->
+<section id="proof">
+  <div class="container">
+    <div class="section-head reveal" style="margin-bottom:30px">
+      <span class="section-divider"></span>
+      <span class="eyebrow">Feedback dari calon pengguna</span>
+      <h2 class="display-2" style="margin-top:18px">Apa kata mereka yang <span class="italic-accent">sudah mencoba</span>?</h2>
+      <span class="proof-note">⚠ Simulasi testimoni — contoh feedback dari target pengguna selama riset prototype</span>
+    </div>
+
+    <div class="proof-grid">
+      <div class="proof-card reveal">
+        <div class="proof-stars">★★★★★</div>
+        <p class="proof-quote">"Pertama kali lihat templatenya langsung mikir ini bukan portfolio mahasiswa biasa. Layoutnya bersih, warnanya elegan, dan rasanya seperti website agency."</p>
+        <div class="proof-author">
+          <span class="proof-avatar">A</span>
+          <div>
+            <div class="n">Aldi P.</div>
+            <div class="r">Mahasiswa Desain · Surabaya</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="proof-card reveal">
+        <div class="proof-stars">★★★★★</div>
+        <p class="proof-quote">"Saya freelancer dan butuh portofolio yang serius. Versi Pro pas banget—ada timeline, ada stats, ada modal kontak. Klien langsung percaya."</p>
+        <div class="proof-author">
+          <span class="proof-avatar">R</span>
+          <div>
+            <div class="n">Rania K.</div>
+            <div class="r">Freelance Designer · Jakarta</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="proof-card reveal">
+        <div class="proof-stars">★★★★★</div>
+        <p class="proof-quote">"Premium-nya beda level. Animasinya halus, layoutnya kayak case study di Awwwards. Worth banget buat yang lagi serius cari kerja."</p>
+        <div class="proof-author">
+          <span class="proof-avatar">D</span>
+          <div>
+            <div class="n">Dimas A.</div>
+            <div class="r">Software Engineer · Bandung</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-divider"></span>
+      <span class="eyebrow">Pertanyaan</span>
+      <h2 class="display-2" style="margin-top:18px">Yang sering <span class="gold-text">ditanyakan</span>.</h2>
+    </div>
+
+    <div class="faq">
+      <details class="faq-item reveal">
+        <summary>Apakah saya harus bisa coding untuk pakai FoliOpus?</summary>
+        <div class="faq-body">Tidak. Semua konten dapat diubah melalui satu file <code style="color:var(--gold-light)">data.js</code> berisi teks, link, dan daftar proyek. Untuk pengguna yang tidak ingin menyentuh kode sama sekali, kami menyediakan layanan full-service.</div>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Apakah bisa request bantuan untuk isi data dan setup?</summary>
+        <div class="faq-body">Ya. Add-on <em>Full-Service</em> mencakup pengisian data, kustomisasi warna sesuai brand pribadimu, dan deploy ke Vercel termasuk setup custom domain.</div>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Apakah bisa pakai domain sendiri?</summary>
+        <div class="faq-body">Bisa. FoliOpus dideploy via Vercel yang mendukung custom domain gratis. Cukup arahkan DNS dari registrar domainmu—kami sediakan panduan langkah demi langkah.</div>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Apa beda Starter, Pro, dan Premium?</summary>
+        <div class="faq-body">Starter adalah single-page sederhana untuk pemula. Pro menambahkan multi-section, timeline, dan project showcase. Premium membawa pengalaman cinematic dengan case study layout, motion halus, dan branding yang lebih refined.</div>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Apakah website ini bisa dibuka di HP?</summary>
+        <div class="faq-body">Tentu. Semua template dirancang mobile-first dan sudah diuji dari layar 360px sampai layar desktop besar.</div>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Apakah sistem login ini sistem autentikasi produksi?</summary>
+        <div class="faq-body"><strong style="color:var(--gold-light)">Tidak.</strong> Halaman login/register saat ini adalah <em>demo prototype</em> berbasis localStorage browser. Data akun hanya tersimpan di perangkat lokal pengguna dan tidak dienkripsi. Sistem ini tidak boleh dianggap sebagai autentikasi produksi. Untuk versi commercial release, autentikasi akan dipindahkan ke backend yang aman.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section id="cta">
+  <div class="container">
+    <div class="final-cta reveal">
+      <span class="eyebrow" style="margin-bottom:18px">Mulai sekarang</span>
+      <h2>Siap punya portofolio digital yang terlihat <span class="italic-accent">lebih serius</span>?</h2>
+      <p>Pilih template, isi datamu, dan publikasikan dalam hitungan jam—bukan minggu.</p>
+      <div class="final-cta-actions">
+        <a href="#templates" class="btn btn-primary btn-lg">Lihat Template <span class="arrow">→</span></a>
+        <a href="./template-1/index.html" class="btn btn-ghost btn-lg">Mulai dari Starter</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo">
+          <span class="nav-logo-mark">F</span>
+          <span>FoliOpus</span>
+        </a>
+        <p>Portfolio digital interaktif untuk personal branding profesional muda. Dibangun untuk kreator yang serius.</p>
+      </div>
+      <div>
+        <h5>Produk</h5>
+        <ul>
+          <li><a href="./template-1/index.html">Starter</a></li>
+          <li><a href="./template-2/index.html">Pro</a></li>
+          <li><a href="./template-3/index.html">Premium</a></li>
+          <li><a href="#pricing">Harga</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Sumber Daya</h5>
+        <ul>
+          <li><a href="#process">Cara Kerja</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#showcase">Showcase</a></li>
+          <li><a href="login.html">Masuk (Demo)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Kontak</h5>
+        <ul>
+          <li><a href="#cta">Pesan Layanan</a></li>
+          <li><a href="#" data-toast="Halaman kontak dalam pengembangan (demo).">Email Kami</a></li>
+          <li><a href="https://github.com/Rokurakun/FoliOpus" target="_blank" rel="noopener">GitHub Repo</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 FoliOpus. Dibangun dengan HTML, CSS, dan JavaScript native.</span>
+      <span>Made with <span style="color:var(--gold)">●</span> untuk kreator Indonesia.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <span class="ico">✓</span>
+  <span id="toastMsg">Notifikasi</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

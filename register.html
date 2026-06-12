@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daftar · FoliOpus (Demo)</title>
+<meta name="description" content="Halaman daftar demo FoliOpus. Mode prototype lokal—bukan sistem autentikasi produksi.">
+<meta name="theme-color" content="#050505">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23D6A84F'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia' font-weight='700' font-size='18' fill='%231a1407'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient-bg"></div>
+<div class="ambient-grid"></div>
+
+<div class="auth-wrap">
+  <div class="auth-card">
+    <a href="index.html" class="auth-back">← Kembali ke beranda</a>
+
+    <h1>Buat akun demo</h1>
+    <p class="sub">Coba dashboard prototype FoliOpus.</p>
+
+    <div class="auth-disclaimer" role="note">
+      <span class="ico">!</span>
+      <div>
+        <strong>Mode Demo:</strong> data akun hanya tersimpan di browser lokal (localStorage), tidak dienkripsi, dan tidak dikirim ke server. <strong>Jangan gunakan password yang sama dengan akun penting lainnya.</strong> Ini bukan sistem autentikasi produksi.
+      </div>
+    </div>
+
+    <form id="registerForm" novalidate>
+      <div class="field">
+        <label for="name">Nama</label>
+        <input type="text" id="name" name="name" placeholder="Nama lengkap" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="kamu@email.com" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="password">Password (demo)</label>
+        <input type="password" id="password" name="password" placeholder="Minimal 6 karakter" autocomplete="new-password" required>
+      </div>
+      <div class="field-error" id="err" aria-live="polite"></div>
+      <button type="submit" class="btn btn-primary">Daftar Demo <span class="arrow">→</span></button>
+    </form>
+
+    <div class="auth-foot">
+      Sudah punya akun demo? <a href="login.html">Masuk di sini</a>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <span class="ico">✓</span>
+  <span id="toastMsg">Notifikasi</span>
+</div>
+
+<script src="script.js"></script>
+<script>
+(function () {
+  const form = document.getElementById('registerForm');
+  const err = document.getElementById('err');
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    err.textContent = '';
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const password = document.getElementById('password').value;
+
+    if (!name || !email || !password) { err.textContent = 'Semua kolom wajib diisi.'; return; }
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { err.textContent = 'Format email tidak valid.'; return; }
+    if (password.length < 6) { err.textContent = 'Password minimal 6 karakter.'; return; }
+
+    try {
+      const raw = localStorage.getItem('foliopus_demo_users');
+      const users = raw ? JSON.parse(raw) : [];
+      if (users.some(u => u.email === email)) {
+        err.textContent = 'Email sudah terdaftar di demo lokal ini.';
+        return;
+      }
+      users.push({ name, email, password, ts: Date.now() });
+      localStorage.setItem('foliopus_demo_users', JSON.stringify(users));
+      window.FoliOpus?.showToast('Akun demo dibuat. Silakan masuk.');
+      setTimeout(() => { window.location.href = 'login.html'; }, 1100);
+    } catch (e) {
+      err.textContent = 'Browser tidak mendukung penyimpanan lokal.';
+    }
+  });
+})();
+</script>
+</body>
+</html>

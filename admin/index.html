@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - FoliOpus</title>
+  <meta name="description" content="Dashboard admin FoliOpus untuk mengedit landing page, memantau transaksi, dan mengecek pendapatan.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-page">
+  <div class="admin-shell">
+    <aside class="admin-sidebar">
+      <a class="admin-brand" href="../index.html">
+        <span class="admin-brand-mark">F</span>
+        <span><strong>FoliOpus</strong><span>Admin Control</span></span>
+      </a>
+      <nav class="admin-nav" aria-label="Navigasi admin">
+        <a class="active" href="#overview">Overview</a>
+        <a href="#landing-editor">Edit Landing</a>
+        <a href="#package-editor">Paket & Harga</a>
+        <a href="#sales">Penjualan</a>
+        <a href="#orders">Transaksi</a>
+      </nav>
+      <div class="admin-note">
+        <b>Admin demo</b><br>
+        Username: <b>admin</b><br>
+        Email: <b>admin@gmail.com</b><br>
+        Password: <b>admin123</b>
+      </div>
+    </aside>
+
+    <main class="admin-main">
+      <header class="admin-topbar">
+        <div>
+          <div class="admin-kicker">Admin page</div>
+          <h1 class="admin-title">Dashboard Admin FoliOpus</h1>
+          <p class="admin-subtitle">Halaman ini berasal dari project landing page lama yang sekarang diubah fungsinya menjadi admin page. Dari sini admin bisa mengatur konten landing page utama dan memantau arus penjualan/pendapatan.</p>
+        </div>
+        <div class="admin-actions">
+          <a class="btn-soft" href="../index.html" target="_blank" rel="noopener">Preview Landing ↗</a>
+          <button class="btn-danger" id="logoutBtn">Logout</button>
+        </div>
+      </header>
+
+      <div class="admin-alert" id="authNotice">
+        <span>⚠️</span>
+        <div><b>Mode prototype:</b> autentikasi, konten landing, dan transaksi masih berbasis <b>localStorage</b>. Cocok untuk demo/deadline, belum untuk produksi asli.</div>
+      </div>
+
+      <section id="overview" class="metric-grid" aria-label="Ringkasan admin">
+        <article class="metric-card">
+          <span>Total Pendapatan Paid</span>
+          <strong id="paidRevenue">Rp0</strong>
+          <small>Dihitung dari transaksi status Paid</small>
+        </article>
+        <article class="metric-card">
+          <span>Potensi Pendapatan</span>
+          <strong id="grossRevenue">Rp0</strong>
+          <small>Paid + Pending</small>
+        </article>
+        <article class="metric-card">
+          <span>Total Transaksi</span>
+          <strong id="totalOrders">0</strong>
+          <small>Semua order tersimpan di browser ini</small>
+        </article>
+        <article class="metric-card">
+          <span>Pending Order</span>
+          <strong id="pendingOrders">0</strong>
+          <small>Butuh follow-up pembayaran</small>
+        </article>
+      </section>
+
+      <section id="landing-editor" class="admin-section">
+        <div class="admin-section-head">
+          <div>
+            <h2>Edit Halaman Utama / Landing Page</h2>
+            <p class="section-desc">Perubahan akan tersimpan di browser dan langsung dibaca oleh <code>../index.html</code>.</p>
+          </div>
+          <button class="btn-soft" id="resetLandingBtn" type="button">Reset Konten</button>
+        </div>
+
+        <form id="landingForm">
+          <div class="editor-grid">
+            <div class="field">
+              <label for="heroEyebrow">Hero Eyebrow</label>
+              <input id="heroEyebrow" name="heroEyebrow" type="text">
+            </div>
+            <div class="field">
+              <label for="navButton">Tombol Navbar</label>
+              <input id="navButton" name="navButton" type="text">
+            </div>
+          </div>
+          <div class="field">
+            <label for="heroTitle">Judul Hero</label>
+            <textarea id="heroTitle" name="heroTitle"></textarea>
+          </div>
+          <div class="field">
+            <label for="heroLead">Deskripsi Hero</label>
+            <textarea id="heroLead" name="heroLead"></textarea>
+          </div>
+          <div class="editor-grid">
+            <div class="field">
+              <label for="heroPrimary">CTA Utama</label>
+              <input id="heroPrimary" name="heroPrimary" type="text">
+            </div>
+            <div class="field">
+              <label for="heroSecondary">CTA Kedua</label>
+              <input id="heroSecondary" name="heroSecondary" type="text">
+            </div>
+          </div>
+          <div class="editor-grid">
+            <div class="field">
+              <label for="finalTitle">Judul Final CTA</label>
+              <textarea id="finalTitle" name="finalTitle"></textarea>
+            </div>
+            <div class="field">
+              <label for="finalText">Deskripsi Final CTA</label>
+              <textarea id="finalText" name="finalText"></textarea>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button class="btn-primary" type="submit">Simpan Perubahan Landing</button>
+            <a class="btn-secondary" href="../index.html" target="_blank" rel="noopener">Lihat Hasil</a>
+          </div>
+        </form>
+      </section>
+
+      <section id="package-editor" class="admin-section">
+        <div class="admin-section-head">
+          <div>
+            <h2>Edit Paket, Harga, dan Deskripsi</h2>
+            <p class="section-desc">Paket ini akan mengubah kartu template dan kartu pricing di landing page utama.</p>
+          </div>
+        </div>
+        <form id="packageForm">
+          <div class="editor-grid three">
+            <article class="package-editor">
+              <h3>Starter</h3>
+              <div class="field"><label for="starterName">Nama Paket</label><input id="starterName" name="starterName" type="text"></div>
+              <div class="field"><label for="starterPrice">Harga</label><input id="starterPrice" name="starterPrice" type="text"></div>
+              <div class="field"><label for="starterDesc">Deskripsi</label><textarea id="starterDesc" name="starterDesc"></textarea></div>
+            </article>
+            <article class="package-editor">
+              <h3>Pro</h3>
+              <div class="field"><label for="proName">Nama Paket</label><input id="proName" name="proName" type="text"></div>
+              <div class="field"><label for="proPrice">Harga</label><input id="proPrice" name="proPrice" type="text"></div>
+              <div class="field"><label for="proDesc">Deskripsi</label><textarea id="proDesc" name="proDesc"></textarea></div>
+            </article>
+            <article class="package-editor">
+              <h3>Premium</h3>
+              <div class="field"><label for="premiumName">Nama Paket</label><input id="premiumName" name="premiumName" type="text"></div>
+              <div class="field"><label for="premiumPrice">Harga</label><input id="premiumPrice" name="premiumPrice" type="text"></div>
+              <div class="field"><label for="premiumDesc">Deskripsi</label><textarea id="premiumDesc" name="premiumDesc"></textarea></div>
+            </article>
+          </div>
+          <div class="form-actions">
+            <button class="btn-primary" type="submit">Simpan Paket & Harga</button>
+            <button class="btn-soft" type="button" id="resetPackageBtn">Reset Paket</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="sales" class="admin-section">
+        <div class="admin-section-head">
+          <div>
+            <h2>Arus Penjualan dan Pendapatan</h2>
+            <p class="section-desc">Tambah transaksi manual untuk simulasi arus penjualan. Revenue otomatis dihitung dari tabel transaksi.</p>
+          </div>
+          <div class="admin-actions">
+            <button class="btn-soft" id="seedSalesBtn" type="button">Isi Data Contoh</button>
+            <button class="btn-soft" id="exportCsvBtn" type="button">Export CSV</button>
+          </div>
+        </div>
+
+        <form id="salesForm" class="sales-form">
+          <div class="field"><label for="buyerName">Nama Customer</label><input id="buyerName" required placeholder="Contoh: Devin"></div>
+          <div class="field"><label for="packageName">Paket</label><select id="packageName"><option>Starter</option><option>Pro</option><option>Premium</option><option>Full-Service</option></select></div>
+          <div class="field"><label for="amount">Nominal</label><input id="amount" type="number" min="0" step="1000" required placeholder="499000"></div>
+          <div class="field"><label for="status">Status</label><select id="status"><option>Paid</option><option>Pending</option><option>Cancelled</option></select></div>
+          <button class="btn-primary" type="submit">Tambah</button>
+        </form>
+      </section>
+
+      <section id="orders" class="admin-section">
+        <div class="admin-section-head">
+          <div>
+            <h2>Daftar Transaksi</h2>
+            <p class="section-desc">Ubah status paid/pending/cancelled atau hapus transaksi dari tabel.</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Tanggal</th>
+                <th>Customer</th>
+                <th>Paket</th>
+                <th>Nominal</th>
+                <th>Status</th>
+                <th>Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="ordersBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="admin-section">
+        <h2>Alur Project Sekarang</h2>
+        <div class="preview-box">
+          <p><strong>Guest:</strong> buka <code>index.html</code> → melihat landing page utama.</p>
+          <p><strong>Admin:</strong> buka <code>login.html</code> → masukkan <code>admin/admin123</code> atau <code>admin@gmail.com/admin123</code> → masuk ke <code>admin/index.html</code>.</p>
+          <p><strong>Demo user/non-admin:</strong> input selain admin akan dianggap guest dan diarahkan kembali ke landing page.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+  <div class="admin-toast" id="adminToast">Tersimpan</div>
+  <script src="app.js"></script>
+</body>
+</html>

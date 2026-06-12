@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pro Portfolio · FoliOpus</title>
+<meta name="description" content="FoliOpus Pro — template portofolio multi-section dengan timeline, stats, dan project showcase.">
+<meta name="theme-color" content="#0B0F14">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23D6A84F'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia' font-weight='700' font-size='18' fill='%231a1407'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="ambient"></div>
+
+<header class="topbar">
+  <a href="../index.html" class="logo"><span class="mark">F</span> FoliOpus<span class="muted"> / Pro</span></a>
+  <nav class="topnav" aria-label="Navigasi">
+    <a href="#about">About</a>
+    <a href="#timeline">Logs</a>
+    <a href="#work">Work</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="contact-btn" id="openContact" type="button">Hubungi <span>→</span></button>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <span class="eyebrow"><span class="d"></span> <span id="statusTxt">Available for work</span></span>
+        <h1 id="name">—</h1>
+        <p class="role" id="role">—</p>
+        <p class="tagline" id="tagline">—</p>
+        <div class="hero-actions">
+          <a href="#work" class="btn primary">Lihat Pekerjaan →</a>
+          <a href="#contact" class="btn ghost">Mari berkolaborasi</a>
+        </div>
+      </div>
+      <aside class="hero-right">
+        <div class="avatar" id="avatar"></div>
+        <div class="hero-meta">
+          <span id="loc">—</span>
+          <span class="dot-sep">·</span>
+          <span><span id="years">—</span> tahun pengalaman</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="block reveal" id="about">
+    <div class="block-head">
+      <span class="eyebrow gold">01 / About</span>
+      <h2 id="aboutTitle">—</h2>
+    </div>
+    <div class="about-body" id="aboutBody"></div>
+  </section>
+
+  <!-- Timeline -->
+  <section class="block reveal" id="timeline">
+    <div class="block-head">
+      <span class="eyebrow gold">02 / Logs</span>
+      <h2>Perjalanan profesional.</h2>
+    </div>
+    <ol class="timeline" id="timelineList"></ol>
+  </section>
+
+  <!-- Work -->
+  <section class="block reveal" id="work">
+    <div class="block-head">
+      <span class="eyebrow gold">03 / Work</span>
+      <h2>Beberapa proyek pilihan.</h2>
+    </div>
+    <div class="work-grid" id="workList"></div>
+  </section>
+
+  <!-- Stats -->
+  <section class="block reveal" id="stats">
+    <div class="stats" id="statsList"></div>
+  </section>
+
+  <!-- Skills -->
+  <section class="block reveal" id="skills">
+    <div class="block-head">
+      <span class="eyebrow gold">04 / Skills</span>
+      <h2>Apa yang saya gunakan.</h2>
+    </div>
+    <div class="skills-grid" id="skillsList"></div>
+  </section>
+
+  <!-- Contact -->
+  <section class="block reveal" id="contact">
+    <div class="block-head">
+      <span class="eyebrow gold">05 / Contact</span>
+      <h2>Mari bicara soal proyek berikutnya.</h2>
+    </div>
+    <div class="contact-grid" id="contactList"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>© <span id="yr"></span></span>
+  <span>Powered by <a href="../index.html">FoliOpus Pro</a></span>
+</footer>
+
+<!-- Contact Modal -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card">
+    <button class="modal-close" id="closeModal" aria-label="Tutup">×</button>
+    <h3 id="modalTitle">Mari bicara</h3>
+    <p class="muted">Isi singkat di bawah, saya akan respon dalam 1×24 jam.</p>
+    <form id="contactForm" novalidate>
+      <div class="field">
+        <label for="cname">Nama</label>
+        <input id="cname" type="text" required>
+      </div>
+      <div class="field">
+        <label for="cemail">Email</label>
+        <input id="cemail" type="email" required>
+      </div>
+      <div class="field">
+        <label for="cmsg">Pesan singkat</label>
+        <textarea id="cmsg" rows="4" required></textarea>
+      </div>
+      <button type="submit" class="btn primary full">Kirim Pesan →</button>
+      <p class="modal-note">Form ini adalah demo statis—tidak terhubung ke email server.</p>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><span class="ico">✓</span> <span id="toastMsg"></span></div>
+
+<script src="./data.js"></script>
+<script src="./script.js"></script>
+</body>
+</html>

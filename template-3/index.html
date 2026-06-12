@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Portfolio · FoliOpus</title>
+<meta name="description" content="FoliOpus Premium — template portofolio cinematic untuk software engineer, kreator, dan profesional yang ingin terlihat standout.">
+<meta name="theme-color" content="#050505">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23D6A84F'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia' font-weight='700' font-size='18' fill='%231a1407'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,ital,wght@9..144,0,400;9..144,0,500;9..144,0,600;9..144,1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Ambient cinematic background -->
+<div class="ambient" aria-hidden="true">
+  <div class="glow glow-1"></div>
+  <div class="glow glow-2"></div>
+  <div class="grain"></div>
+</div>
+
+<!-- Top bar -->
+<header class="topbar" id="topbar">
+  <a href="../index.html" class="brand">
+    <span class="brand-mark">F</span>
+    <span class="brand-name">FoliOpus<span class="brand-sub"> / Premium</span></span>
+  </a>
+  <nav class="topnav" aria-label="Navigasi utama">
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#case">Case Study</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a href="#contact" class="cta-pill">Mulai kolaborasi <span aria-hidden="true">→</span></a>
+</header>
+
+<main>
+
+  <!-- ============== HERO ============== -->
+  <section class="hero" id="hero">
+    <div class="hero-grid">
+      <div class="hero-left">
+        <span class="status">
+          <span class="status-dot" id="statusDot"></span>
+          <span id="statusTxt">Tersedia untuk proyek baru</span>
+        </span>
+        <h1 class="hero-name">
+          <span id="heroName">—</span>
+        </h1>
+        <p class="hero-role-line">
+          <span class="hero-role-prefix">adalah</span>
+          <span class="hero-role" id="heroRole">—</span>
+        </p>
+        <p class="hero-tagline" id="heroTagline">—</p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary">Lihat signature work <span aria-hidden="true">→</span></a>
+          <a href="#contact" class="btn btn-outline">Hubungi langsung</a>
+        </div>
+        <div class="hero-meta">
+          <span id="heroLoc">—</span>
+          <span class="sep">·</span>
+          <span id="heroAvailNote">—</span>
+        </div>
+      </div>
+
+      <aside class="hero-right" aria-hidden="true">
+        <!-- Premium portrait card -->
+        <div class="portrait-card">
+          <div class="portrait-glow"></div>
+          <div class="portrait-inner">
+            <div class="portrait-mark" id="portraitMark">A</div>
+            <div class="portrait-rings">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+          <div class="portrait-tag">Senior · Available · Remote</div>
+        </div>
+
+        <!-- Floating achievement cards -->
+        <div class="ach-stack" id="achStack"></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============== ABOUT ============== -->
+  <section class="block reveal" id="about">
+    <div class="block-head">
+      <span class="eyebrow" id="aboutEyebrow">01 — About</span>
+      <h2 class="display" id="aboutTitle">Tentang</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-body" id="aboutBody"></div>
+      <aside class="about-side">
+        <div class="side-card">
+          <span class="side-lab">Berbasis di</span>
+          <span class="side-val" id="aboutLoc">—</span>
+        </div>
+        <div class="side-card">
+          <span class="side-lab">Status</span>
+          <span class="side-val gold" id="aboutAvail">—</span>
+        </div>
+        <div class="side-card">
+          <span class="side-lab">Fokus saat ini</span>
+          <span class="side-val">SaaS · Fintech · Design Systems</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============== SIGNATURE WORK ============== -->
+  <section class="block reveal" id="work">
+    <div class="block-head">
+      <span class="eyebrow">02 — Signature Work</span>
+      <h2 class="display">Proyek pilihan <em>yang membentuk perjalanan saya.</em></h2>
+    </div>
+    <div class="work-grid" id="workGrid"></div>
+  </section>
+
+  <!-- ============== CASE STUDY ============== -->
+  <section class="block reveal" id="case">
+    <div class="block-head">
+      <span class="eyebrow" id="caseEyebrow">03 — Case Study Highlight</span>
+      <h2 class="display" id="caseTitle">—</h2>
+    </div>
+
+    <article class="case-card">
+      <div class="case-visual" aria-hidden="true">
+        <div class="case-mock">
+          <div class="mock-bar">
+            <span></span><span></span><span></span>
+            <span class="mock-url">halcyon.app</span>
+          </div>
+          <div class="mock-body">
+            <div class="mock-row mock-row-lg"></div>
+            <div class="mock-row"></div>
+            <div class="mock-row mock-row-md"></div>
+            <div class="mock-cards">
+              <div class="mock-c"></div><div class="mock-c"></div><div class="mock-c"></div>
+            </div>
+            <div class="mock-chart">
+              <svg viewBox="0 0 240 80" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="cg" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#F8D98A" stop-opacity="0.55"/>
+                    <stop offset="100%" stop-color="#F8D98A" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <path d="M0,60 C30,55 50,40 70,42 C95,44 110,30 135,22 C160,14 180,18 200,12 C215,8 230,10 240,8 L240,80 L0,80 Z" fill="url(#cg)"/>
+                <path d="M0,60 C30,55 50,40 70,42 C95,44 110,30 135,22 C160,14 180,18 200,12 C215,8 230,10 240,8" fill="none" stroke="#F8D98A" stroke-width="1.6"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-content">
+        <div class="case-meta">
+          <span><b>Klien</b> <span id="caseClient">—</span></span>
+          <span><b>Tahun</b> <span id="caseYear">—</span></span>
+          <span><b>Peran</b> <span id="caseRole">—</span></span>
+          <span><b>Durasi</b> <span id="caseDuration">—</span></span>
+        </div>
+
+        <div class="case-section">
+          <h4>Tantangan</h4>
+          <p id="caseChallenge">—</p>
+        </div>
+        <div class="case-section">
+          <h4>Pendekatan</h4>
+          <p id="caseApproach">—</p>
+        </div>
+        <div class="case-section">
+          <h4>Hasil</h4>
+          <p id="caseOutcome">—</p>
+        </div>
+
+        <div class="case-metrics" id="caseMetrics"></div>
+      </div>
+    </article>
+  </section>
+
+  <!-- ============== EXPERIENCE ============== -->
+  <section class="block reveal" id="experience">
+    <div class="block-head">
+      <span class="eyebrow">04 — Experience</span>
+      <h2 class="display">Perjalanan karier.</h2>
+    </div>
+    <ol class="exp-list" id="expList"></ol>
+  </section>
+
+  <!-- ============== METRICS ============== -->
+  <section class="block reveal" id="metrics">
+    <div class="metrics-card">
+      <span class="eyebrow gold">05 — In Numbers</span>
+      <h2 class="display">Selama 8 tahun terakhir.</h2>
+      <div class="metrics-grid" id="metricsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============== SKILLS ============== -->
+  <section class="block reveal" id="skills">
+    <div class="block-head">
+      <span class="eyebrow">06 — Capabilities</span>
+      <h2 class="display">Apa yang saya gunakan setiap hari.</h2>
+    </div>
+    <div class="skills-grid" id="skillsGrid"></div>
+  </section>
+
+  <!-- ============== CONTACT ============== -->
+  <section class="block reveal" id="contact">
+    <div class="block-head">
+      <span class="eyebrow">07 — Contact</span>
+      <h2 class="display">Mari bicara soal proyek <em>berikutnya.</em></h2>
+      <p class="lead" id="contactIntro">—</p>
+    </div>
+    <div class="contact-grid" id="contactGrid"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>© <span id="yr"></span> — Crafted with intent.</span>
+  <span>Powered by <a href="../index.html">FoliOpus Premium</a></span>
+</footer>
+
+<!-- ============== PROJECT DETAIL MODAL ============== -->
+<div class="modal" id="projModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card">
+    <button class="modal-close" data-close aria-label="Tutup detail">×</button>
+    <span class="eyebrow gold" id="modalCat">—</span>
+    <h3 id="modalTitle">—</h3>
+    <p class="modal-result" id="modalResult">—</p>
+    <p id="modalDesc">—</p>
+    <dl class="modal-dl">
+      <div><dt>Klien</dt><dd id="modalClient">—</dd></div>
+      <div><dt>Scope</dt><dd id="modalScope">—</dd></div>
+      <div><dt>Outcome</dt><dd id="modalOutcome">—</dd></div>
+    </dl>
+    <div class="modal-stack" id="modalStack"></div>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <span class="ico">✓</span> <span id="toastMsg"></span>
+</div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

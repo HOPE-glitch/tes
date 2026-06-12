@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Starter Portfolio · FoliOpus</title>
+<meta name="description" content="FoliOpus Starter — template portofolio single-page sederhana dan elegan.">
+<meta name="theme-color" content="#0B0F14">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23D6A84F'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia' font-weight='700' font-size='18' fill='%231a1407'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-glow"></div>
+
+<a href="../index.html" class="back-link">← Kembali ke FoliOpus</a>
+
+<main class="container">
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="avatar" id="avatar" aria-hidden="true"></div>
+    <div class="status" id="status"><span class="dot"></span> <span id="statusTxt">Available for work</span></div>
+    <h1 id="name">—</h1>
+    <p class="role" id="role">—</p>
+    <p class="tagline" id="tagline">—</p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn btn-primary">Lihat Karya →</a>
+      <a href="#contact" class="btn btn-ghost">Hubungi Saya</a>
+    </div>
+    <p class="loc" id="loc">—</p>
+  </section>
+
+  <!-- About -->
+  <section class="block" id="about">
+    <span class="eyebrow">Tentang</span>
+    <h2>Sedikit cerita tentang saya.</h2>
+    <p id="bio">—</p>
+  </section>
+
+  <!-- Skills -->
+  <section class="block" id="skills">
+    <span class="eyebrow">Keahlian</span>
+    <h2>Apa yang saya kerjakan.</h2>
+    <div class="skills" id="skillsList"></div>
+  </section>
+
+  <!-- Projects -->
+  <section class="block" id="projects">
+    <span class="eyebrow">Proyek</span>
+    <h2>Beberapa karya pilihan.</h2>
+    <div class="projects" id="projectsList"></div>
+  </section>
+
+  <!-- Contact -->
+  <section class="block" id="contact">
+    <span class="eyebrow">Kontak</span>
+    <h2>Mari bicara.</h2>
+    <p class="muted">Terbuka untuk kolaborasi proyek, magang, atau sekadar ngobrol soal web.</p>
+    <div class="contacts" id="contacts"></div>
+  </section>
+
+  <footer class="foot">
+    <span>© <span id="yr"></span> · Powered by <a href="../index.html">FoliOpus Starter</a></span>
+  </footer>
+</main>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
